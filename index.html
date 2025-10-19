@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clipped Image Background Text Effect</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            overflow: hidden;
+            padding: 0;
+            margin: 0;
+        }
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100dvh;
+            background-color: black;
+        }
+
+        .text {
+            text-transform: uppercase;
+            font-size: 5rem;
+            font-weight: 900;
+            font-family: Arial, Helvetica, sans-serif;
+            color: transparent;
+            background: url('./clipped.jpg') no-repeat scroll;
+            background-size: cover;
+            -webkit-background-clip: text;
+        }
+
+    </style>
+</head>
+<body>
+    
+
+    <p class="text">Text Effect</p>
+
+</body>
+</html>
